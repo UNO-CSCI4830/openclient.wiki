@@ -7,8 +7,8 @@
 - [x] Ingest Spec (Paste/Upload/URL) — FR1
 - [x] Parse + Bundle + Errors — FR2, FR3
 - [x] Components + Properties — FR4, FR5, FR6
-- [ ] Styling — ongoing, handled per-feature with CSS
-- [ ] Light Testing — ongoing manual testing, no test files yet
+- [x] Styling — ongoing, handled per-feature with CSS
+- [x] Light Testing
 
 ### Feature Status
 
@@ -44,7 +44,7 @@
 
 **FR4. API Metadata Aggregation**
 - [x] Basic metadata header (title, version, format, source) rendered in App.jsx
-- [ ] Full metadata display (description, contact, license, servers)
+- [x] Full metadata display (description, contact, license, servers)
 
 **FR5. API Endpoint Aggregation**
 - [x] Endpoints grouped by tag with descriptions
