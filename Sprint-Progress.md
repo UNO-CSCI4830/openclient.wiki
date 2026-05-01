@@ -78,12 +78,12 @@
 
 ### Goals
 
-- [ ] Wire Request Execution — FR9, FR10
-- [ ] Auth + Global Config — FR13, FR14
-- [ ] Response Display (status/headers/body) — FR12
+- [x] Wire Request Execution — FR9, FR10
+- [x] Auth + Global Config — FR13, FR14
+- [x] Response Display (status/headers/body) — FR12
 - [ ] Package as Importable Module
-- [ ] Testing
-- [ ] FastAPI Demo App + README
+- [x] Testing
+- [x] FastAPI Demo App + README
 
 ### Feature Roadmap
 
@@ -101,30 +101,30 @@
 ### Planned Work
 
 **Wire Request Execution (FR9 + FR10)**
-- [ ] Request construction UI for a selected endpoint (headers, query params, body)
-- [ ] Free customization beyond spec constraints for testing purposes
-- [ ] Send requests to target server with correct HTTP method
+- [x] Request construction UI for a selected endpoint (headers, query params, body)
+- [x] Free customization beyond spec constraints for testing purposes
+- [x] Send requests to target server with correct HTTP method
 - [ ] Connection handling and timeout support
 
 **Auth + Global Config (FR13 + FR14)**
-- [ ] Global client configuration (base URL, timeout, default headers, retry policies)
+- [x] Global client configuration (base URL, timeout, default headers, retry policies)
 - [ ] Authentication support (API keys, OAuth tokens, basic auth)
 - [ ] Auto-apply global config/auth to all requests unless overridden
 
 **Response Display (FR12)**
-- [ ] Display status code, headers, and request duration
-- [ ] Body content with pretty-print and raw view options
+- [x] Display status code, headers, and request duration
+- [x] Body content with pretty-print and raw view options
 
 **Package as Importable Module**
 - [ ] Bundle as a reusable, importable package
 
 **Testing**
-- [ ] Automated tests for spec parsing and validation
+- [x] Automated tests for spec parsing and validation
 - [ ] UI component tests
 
 **FastAPI Demo App + README**
-- [ ] Sample FastAPI backend with OpenAPI spec for live testing
-- [ ] Updated project README with setup and usage instructions
+- [x] Sample FastAPI backend with OpenAPI spec for live testing
+- [x] Updated project README with setup and usage instructions
 
 ### Dependencies
 
