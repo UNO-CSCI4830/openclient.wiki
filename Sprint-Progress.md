@@ -14,12 +14,12 @@
 
 | Feature | Issue | PR | Status |
 |---------|-------|----|--------|
-| FR1. OpenAPI Specification Input | #10 (closed) | #34 (merged) | Done |
-| FR2. OpenAPI Specification Validation | #11 (closed) | #35 (merged) | Done |
-| FR3. OpenAPI Specification Parsing/Modeling | #12 (closed) | #36 (merged) | Done |
-| FR4. API Metadata Aggregation | #13 | — | In progress |
+| FR1. OpenAPI Specification Input | #10 (merged) | #34 (merged) | Done |
+| FR2. OpenAPI Specification Validation | #11 (merged) | #35 (merged) | Done |
+| FR3. OpenAPI Specification Parsing/Modeling | #12 (merged) | #36 (merged) | Done |
+| FR4. API Metadata Aggregation | #13 | #39 (merged) | Done |
 | FR5. API Endpoint Aggregation | #14 | #37 (merged) | Done |
-| FR6. API Data Model Aggregation | #15 | #38 (open) | Done |
+| FR6. API Data Model Aggregation | #15 | #38 (merged) | Done |
 
 ### Feature Details
 
