@@ -125,10 +125,3 @@
 **FastAPI Demo App + README**
 - [x] Sample FastAPI backend with OpenAPI spec for live testing
 - [x] Updated project README with setup and usage instructions
-
-### Dependencies
-
-- FR9 (request construction) and FR10 (request execution) are tightly coupled — construction feeds into execution
-- FR12 (response display) depends on FR10 being functional
-- FR13/FR14 (global config/auth) feed into FR10 as default request settings
-- FR7 (endpoint documentation) and FR8 (read-only vs interactive modes) are open issues that may factor into Sprint 2 scope
